@@ -19,3 +19,9 @@ A Linux server health monitoring project.
 
 ## Author
 Mregongka
+
+
+## Additional Monitoring
+- Server hostname
+- System uptime
+- Network connectivity
